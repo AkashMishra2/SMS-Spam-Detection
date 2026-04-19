@@ -1,0 +1,25 @@
+Emails
+
+1 . Free entry in 2 a weekly competition to win FA Cup final tkts 21st May 2005. Text FA to 87121 to receive entry question(std txt rate)
+T&C’s apply 08452810075over18’s" -> spam
+
+2. "WINNER!! As a valued network customer you have been selected to receivea £900 prize reward! To claim call 09061701461. 
+    Claim code KL341. Valid 12hrs only." -> spam
+
+3. "Even my brother is not like to speak with me. They treat me like aids patent."-> ham
+
+4. Had your mobile 11 months or more? U R entitled to Update to the latest colour phones with camera for Free!
+ Call The Mobile Update Co FREE on 08002986030 -> spam
+
+5. URGENT! You have won a guaranteed £1000 cash or £2000 prize! To claim, call 09050090044 now! -> spam
+
+6. I have been searching for the right words to thank you for this breather. I promise i won’t take your help for granted and will fulfil 
+my promise. -> ham
+
+7. Hey – I’ve changed my number – phone me when you get this-> ham
+
+8. WINNER!! You have won a £1000 cash prize! Call 09061701461 to claim. -> spam
+
+9. URGENT! You’ve won a guaranteed £5000 lottery. Send your bank details to get prize.-> spam
+
+10. Congratulations! You’re selected for a holiday raffle. Reply YES to claim your free ticket. -> spam
